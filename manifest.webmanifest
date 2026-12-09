@@ -1,0 +1,21 @@
+{
+  "name": "گردون | همراه تناسب‌اندام",
+  "short_name": "گردون",
+  "description": "برنامه شخصی تمرین و پیگیری تناسب اندام",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7fb",
+  "theme_color": "#596feb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
