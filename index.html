@@ -235,7 +235,7 @@ $('#importData').onchange=e=>{const file=e.target.files&&e.target.files[0];if(!f
 /* Refresh personal panels after reset; old workout planner remains intact. */
 const oldReset=$('#resetApp').onclick;
 $('#resetApp').onclick=()=>{if(!confirm('تمام مشخصات، تمرین‌ها، وظایف و سوابق این دستگاه پاک شوند؟'))return;localStorage.removeItem('gordoon-state');appState=defaultState();appState.profile={name:'',age:'',height:'',weight:'',goalWeight:'',trainingTime:'16:00',goal:'کاهش چربی',sport:'فوتبال'};appState.taskChecks={};appState.customTasks=[];appState.weightHistory=[];updateCounters();renderFocus();renderDays();renderSchedule();renderProfile();renderBMI();renderTasks();renderWeightHistory();document.querySelector('[data-tab="home"]').click();toast('اطلاعات پاک شد و برنامه از نو شروع شد')};
-renderProfile();renderBMI();renderTasks();renderWeightHistory();
+renderProfile();renderBMI();renderTasks();renderWeightHistory();renderFocus();renderDays();renderSchedule();
 
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}</script>
 
